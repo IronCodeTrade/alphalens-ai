@@ -5,6 +5,9 @@
 [![React 19](https://img.shields.io/badge/React-19-61dafb.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg)](https://www.typescriptlang.org/)
 
+**Live Demo (Vercel):** [https://alphalens-ai-liard.vercel.app](https://alphalens-ai-liard.vercel.app)  
+**GitHub Repository:** [https://github.com/IronCodeTrade/alphalens-ai](https://github.com/IronCodeTrade/alphalens-ai)
+
 **AlphaLens AI** is a multimodal financial, FinOps, and macro intelligence workbench built for the **Nebius AI Builder Hackathon**. Analysts and engineers drop in any chart, telemetry dashboard, or report screenshot alongside raw notes, and AlphaLens AI executes a transparent 4-stage pipeline:
 
 1. **Multimodal Vision & Structured Reasoning** — Directly calls **Nebius Token Factory** (`https://api.tokenfactory.nebius.com/v1/chat/completions`) with **NVIDIA Nemotron 3.5 Super VL** (`nvidia/nemotron-3.5-super-vl-120b-a12b`) to extract visual KPIs, anomalies, bull/bear catalysts, and prioritized risks with live token & USD cost telemetry.
